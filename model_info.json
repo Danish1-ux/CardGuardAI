@@ -1,0 +1,13 @@
+{
+  "model_type": "Logistic Regression",
+  "cv_roc_auc": 0.9937529084706803,
+  "optimal_threshold": 0.9,
+  "best_params": {
+    "C": 100,
+    "penalty": "l2",
+    "solver": "liblinear"
+  },
+  "expected_precision": 0.233,
+  "expected_recall": 0.845,
+  "expected_net_savings": 8355.42
+}
